@@ -1,0 +1,65 @@
+/* style.css */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #007bff;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#bukuTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#bukuTable th, #bukuTable td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#bukuTable thead tr {
+    background-color: #007bff;
+    color: white;
+}
+
+#bukuTable tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#bukuTable tbody tr:hover {
+    background-color: #e2f0ff;
+    transition: background-color 0.3s;
+}
+
+.alert {
+    padding: 15px;
+    background-color: #f44336;
+    color: white;
+    margin-top: 20px;
+    border-radius: 5px;
+}
